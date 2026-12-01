@@ -8,9 +8,9 @@ Entry for the [Pitch a Game in One Line](https://make.fun/bounty/u-shino-pitch-a
 
 ## The pitch
 
-> NPC Union: unionize a fantasy RPG's background characters — first demand, bathroom breaks for the guards in the hallway for six years.
+> NPC Union: unionize a fantasy RPG's background characters — first demand: bathroom breaks for guards stuck in one hallway for six years.
 
-One line, 134 characters, in English — a management game where you play the union rep for a fantasy RPG's background characters, and the first demand on the table is bathroom breaks for the guards who have stood in the hallway for six years.
+One line, 136 characters, in English — a management game where you play the union rep for a fantasy RPG's background characters, and the first demand on the table is bathroom breaks for the guards who have stood in the same hallway for six years.
 
 ## How it works
 
